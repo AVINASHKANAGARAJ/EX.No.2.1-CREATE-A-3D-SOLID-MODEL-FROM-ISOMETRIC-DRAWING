@@ -13,22 +13,19 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 ## PROCEDURE
 
  ### STEP-1:  Start the sketch command
-
-	1. First, a new file is opened in the modelling software to begin the sketching 
+1. First, a new file is opened in the modelling software to begin the sketching 
 	process. After opening the workspace, the sketch option is selected from the 
 	toolbar. This allows the user to enter the sketching environment, where the 
 	required 2D drawing can be created.
  ### STEP-2:  Select the Sketch Plane
-
-	   2. After selecting the sketch option, a suitable plane is selected for drawing the 
+ 2. After selecting the sketch option, a suitable plane is selected for drawing the 
 	sketch. The plane is chosen based on the given sketch and its required 
 	orientation. Selecting the correct plane is important because it determines the 
 	direction in which the drawing will be created. Once the plane is selected, the 
 	sketching workspace is opened.
 
 ### STEP-3: Create a Rectangle 
-
-	  3. In the sketching workspace, the given 2D sketch is drawn using the available 
+3. In the sketching workspace, the given 2D sketch is drawn using the available 
 	sketching tools. Different basic drawing features such as lines, circles, arcs, 
 	rectangles and polygons are used wherever required. These tools help in 
 	creating the basic shape and structure of the given sketch. The different 
@@ -38,7 +35,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 	
  ### STEP-4: Extrude Rectangle in XZ Plane
-	4. After completing the basic drawing, sketch modifying tools are used to make 
+4. After completing the basic drawing, sketch modifying tools are used to make 
 	the necessary changes and corrections. Features such as trim, cut, mirror and 
 	move are used wherever required. These tools help in removing unwanted 
 	portions, adjusting the position of objects and making the sketch more 
@@ -48,7 +45,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 
  ### STEP-5:  Start the sketch command
-	  5. Once the sketch is completed, the inspect feature available in the software is 
+ 5. Once the sketch is completed, the inspect feature available in the software is 
 	used to check and measure its dimensions. This helps in verifying the 
 	measurements of the different parts of the sketch. The dimensions are 
 	checked to make sure that the drawing matches the given reference as 
@@ -57,14 +54,14 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 	<img width="410" height="647" alt="image" src="https://github.com/user-attachments/assets/2401e197-afb4-451e-a095-8ec76b1ab3c3" />
 
  ### STEP-6: Select the Sketch Plane
-	6. After checking the sketch and completing the necessary modifications, the 
+6. After checking the sketch and completing the necessary modifications, the 
 	Finish Sketch option is selected. This finalizes the 2D sketch and takes the 
 	user out of the sketching environment. The drawing should be checked 
 	properly before moving on to the next stage.
 	<img width="351" height="182" alt="image" src="https://github.com/user-attachments/assets/2c7fa83a-7001-4554-8662-36ca59b69f44" />
 
 ### STEP-7: Create a CIRCLE 
-	 7. Finally, the drawing mode is selected to prepare the completed sketch for 
+7. Finally, the drawing mode is selected to prepare the completed sketch for 
 	plotting. The available drawing options are used to represent the sketch 
 	according to the ISO standard. This helps in obtaining the required technical 
 	drawing with proper representation. After completing the drawing, the final 
